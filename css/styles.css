@@ -23,6 +23,10 @@ html {
   color: #F5F0E8;
   color: #153150;
   color: #222222;
+  color: #F7CACA;
+  color: #F4C2C2;
+  color: #E7A1B0;
+  color: #F8D7DA;
 }
 
 /* Estilos página principal*/
@@ -385,3 +389,206 @@ body {
 .media-card-video:focus-within .video-toggle {
   display: inline-flex;
 }
+
+/*--Configuración barra para seleccionar los productos--*/
+.category-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.75rem;
+  margin-bottom: 2.5rem;
+  background: #F8D7DA;
+  border: 1px solid rgba(0, 55, 96, 0.12);
+  border-radius: 999px;
+  box-shadow: 0 10px 28px rgba(0, 55, 96, 0.06);
+}
+
+.category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: #000000;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+.category-pill:hover {
+  background: #F4C2C2;
+}
+
+.category-pill.is-active {
+  background: #d69da9;
+  color: #f7cad4;
+}
+
+/*-------------Promociones, ofertas, novedades -------------------*/
+.newsletter {
+  padding:2rem 0;
+  background:linear-gradient(90deg, #F7CACA 0%, #dd999f 100%);
+  color: #000000;
+}
+
+.newsletter-inner {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+}
+
+.subscribe-form {
+  display:flex;
+  gap:0.5rem;
+}
+
+.subscribe-form input {
+  padding:0.6rem 0.8rem;
+  border-radius:8px;
+  border:none;
+  outline:none;
+}
+
+.form-message {
+  margin-top:0.6rem;
+}
+
+.btn-promo{
+background: #dd999f;
+color:#F8D7DA;
+border-radius:8px;
+border:none;
+display:inline-block;
+padding:0.75rem 1.5rem;
+font-weight: 600;
+}
+
+.btn-promo:hover{
+  background: #F8D7DA;
+  color:#E8DDCE;
+}
+
+/* === FOOTER === */
+.footer-sneakerclub {
+  background: #ecc7ca;
+  color: #000000;
+  padding: 2rem 0 1rem;
+  margin-top: 4rem;
+  font-family: "Indie Flower", 'cursive';
+}
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 3rem 0 2rem;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(122, 79, 217, 0.1);
+}
+
+.footer-logo img {
+  max-width: 200px;
+  filter: drop-shadow(0 0 3px rgba(122, 79, 217, 0.1));
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.footer-col h4 {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 0.7rem;
+  text-transform: uppercase;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li {
+  margin-bottom: 0.3rem;
+}
+
+.footer-col a {
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-col a:hover {
+  color: #000000;
+}
+
+.footer-social {
+  padding: 1.5rem 0;
+  background: #ecc7ca;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+.social-icons a {
+  color: #e6a2a7;
+  border: 1.5px solid #000;
+  background: #dd999f;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+.social-icons a:hover {
+  border-color: var(--azul);
+  color: var(--beige);
+  background: rgba(255, 107, 60, 0.1);
+  transform: scale(1.05);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(122, 79, 217, 0.1);
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.85rem;
+  color: var(--#000000);
+  background: var(--azul);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-grid {
+    flex-direction:column;
+    text-align:center;
+    align-items:center;
+  }
+}
+
+  .footer-links {
+    align-items:center;
+    gap:1.5rem;
+  }
+  
+  .footer-col h4 {
+    margin-bottom:0.3rem;
+  }

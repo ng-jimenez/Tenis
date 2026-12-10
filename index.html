@@ -66,7 +66,7 @@
         <!--Sección de inicio del hero-->
         <section class="intro" aria-labelledby="intro-title" id="inicio">
             <h1 class="intro-title" id="intro-title">
-                Estilo<br><span>en cada paso</span>
+                ESTILO<br><span>EN CADA PASO</span>
             </h1>
             <p class="intro-description">
                 Descubre nuestra colección de tenis que combinan comodidad, diseño y estilo para cada ocasión.
@@ -145,10 +145,105 @@
 
         </section>
 
+    <!--SECCIÓN PARA SELECCIONAR LOS PRODUCTOS-->
+<div class="category-bar" role="tablist" aria-label="Categorías de productos">
+        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+          <i class="fa-solid fa-heart" aria-hidden="true"></i> Todos
+        </button>
+        <button class="category-pill" type="button" data-category="tenis urbanos" role="tab" aria-selected="false">
+          <i class="fa-solid fa-vest-patches" aria-hidden="true"></i> Tenis Urbanos
+        </button>
+        <button class="category-pill" type="button" data-category="tenis deportivos" role="tab" aria-selected="false">
+          <i class="fa-solid fa-person-half-dress" aria-hidden="true"></i> Tenis Deportivos
+        </button>
+        <button class="category-pill" type="button" data-category="otros" role="tab" aria-selected="false">
+          <i class="fa-solid fa-shirt" aria-hidden="true"></i> Tenis Casuales &amp; Otros
+        </button>
+      </div>
 
-    </main>
+
+<!--SECCIÓN PARA EL CARRITO DE COMPRAS-->
+
+
+<!--SECCIÓN PARA LAS PROMOCIONES, OFERTAS O NOTICIAS-->
+<section id="contacto" class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>¡DESCUENTOS DEL MES!</h2>
+          <p>¡10% de descuento en tu primer par!</p>
+        </div>
+        <form id="subscribeForm" class="subscribe-form" novalidate>
+          <input id="email" type="email" placeholder="Tu correo electrónico" required />
+          <button class="btn primary" type="submit">Pedir información</button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+      </div>
+    </section>
+
+
+</main>
+
+<!---==========SECCIÓN FOOTER===========--->
+<footer class="footer-sneakerclub">
+<!--logo del footer-->
+<div class="container footer-grid">
+    <!-- Logo -->
+    <div class="footer-logo">
+      <img src="img/logosc.png" alt="LOGO-sneakerclub" width="50" height="50"/>
+    </div>
+
+    <!-- Enlaces -->
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>HISTORIA</h4>
+        <ul>
+          <li><a href="#productos">Productos</a></li><!--pendiente enlazar con menú de productos pdf-->
+          <li><a href="#">Sucursales</a></li>
+        </ul>
+      </div>
+
+
+      <div class="footer-col">
+        <h4>VISITANOS EN:</h4>
+        <ul>
+          <li><a href="https://maps.app.goo.gl/ZURpj3anPFAaCmWW8" target="_blank" rel="noopener noreferrer">Lindavista</a></li>
+          <li><a href="https://maps.app.goo.gl/E21UiyTk8WstJKHcA" target="_blank" rel="noopener noreferrer">Satélite</a></li>
+        </ul>
+      </div>
+
+
+      <div class="footer-col">
+        <h4>¿QUIÉNES SOMOS?</h4>
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#impacto">Historia</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+<!-- Redes sociales -->
+  <div class="footer-social">
+    <div class="container social-icons">
+      <a href="https://www.facebook.com/share/1BRPbYJZYx/?mibextid=wwXIfr"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/whoisnadia.13?cnvx=MWZ5Mmw2a25kb2VoYQ%3D%3D&utm_source=qr" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/@itsss.geraaal?_r=1&_t=ZS-9C73STaPHl9" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+     
+    </div>
+  </div>
+
+<!--Copyright de la página-->
+  <div class="footer-bottom">
+      <div class="container">&copy; <span id="anio"></span> Sneaker Club.</div>
+    </div>
+  
+</footer>
+
+<!--Enlace para el js de los iconos-->
+<script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
 
     <script src="js/script.js"></script>
 
   </body>
 </html>
+
