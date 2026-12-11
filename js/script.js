@@ -177,8 +177,6 @@ videoCards.forEach((card) => {
   }
 
 
-
-
   // Si el video termina por alguna razón, sincroniza el control.
   video.addEventListener('pause', () => {
     if (video.currentTime > 0 && !hoverAvailable.matches) {
