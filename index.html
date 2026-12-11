@@ -23,12 +23,16 @@
   <!--Enlace para el estilo CSS-->
 
     <link rel="stylesheet" href="css/styles.css">
+
+  <!--Enlace para íconos-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 </head>
 
 <!--=============== INICIO DEL BODY ===============-->
 <body>
 
-    <!--Encabezado y barra de navegación-->
+<!--Encabezado y barra de navegación-->
 
     <header class="site-header" id="inicio-sneakerclub">
 
@@ -38,19 +42,31 @@
                 <img src="img/logosc.png" alt="Logo de Sneaker Club">
             </a>
 
-            <!--Opciones de navegación-->
+<!--Opciones de navegación-->
             <nav class="main-nav" aria-label="Navegación principal">
                 <a class="main-nav__link" href="#inicio">Inicio</a>
                 <a class="main-nav__link" href="#productos">Productos</a>
                 <a class="main-nav__link" href="#contacto">Contacto</a>
             </nav>
 
-            <!--Modal para pantallas pequeñas-->
+<!--Ícono carrito de compras-->
+<div class="header-carry">
+
+<button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+
+
+<!--Modal para pantallas pequeñas-->
             <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
                 <span class="menu-toggle__line"></span>
                 <span class="menu-toggle__line"></span>
             </button>
         </div>
+        </div>
+
     </header>
 
     <!--Menú desplegable móvil-->
@@ -89,7 +105,7 @@
                 <div class="media-card__content">
                     <p class="media-card__number">SNEAKER CLUB</p>
                     <h2 class="media-card__title">Estilo<br>Urbano</h2>
-                    <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗️</span></a>
+                    <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗</span></a>
                 </div>
             </article>
 
@@ -116,7 +132,7 @@
                 <div class="media-card__content">
                     <p class="media-card__number">TENIS</p>
                     <h2 class="media-card__title">Estilo<br>Perfecto</h2>
-                    <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗️</span></a>
+                    <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
                 </div>
 
                 <!--Control del video-->
@@ -139,7 +155,7 @@
                 <div class="media-card__content">
                     <p class="media-card__number">NUEVA COLECCIÓN</p>
                     <h2 class="media-card__title">Estilo<br>Único</h2>
-                    <a class="media-card__link" href="#contacto">Ver tenis <span aria-hidden="true">↗️</span></a>
+                    <a class="media-card__link" href="#contacto">Ver tenis <span aria-hidden="true">↗</span></a>
                 </div>
             </article>
 
@@ -148,24 +164,24 @@
     <!--SECCIÓN PARA SELECCIONAR LOS PRODUCTOS-->
 <div class="category-bar" role="tablist" aria-label="Categorías de productos">
         <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
-          <i class="fa-solid fa-heart" aria-hidden="true"></i> Todos
+          <i class="fa-solid fa-border-all" aria-hidden="true"></i> Todos
         </button>
         <button class="category-pill" type="button" data-category="tenis urbanos" role="tab" aria-selected="false">
-          <i class="fa-solid fa-vest-patches" aria-hidden="true"></i> Tenis Urbanos
+          <i class="fa-solid fa-shoe-prints" aria-hidden="true"></i> Tenis Urbanos
         </button>
         <button class="category-pill" type="button" data-category="tenis deportivos" role="tab" aria-selected="false">
-          <i class="fa-solid fa-person-half-dress" aria-hidden="true"></i> Tenis Deportivos
+          <i class="fa-solid fa-person-running" aria-hidden="true"></i> Tenis Deportivos
         </button>
         <button class="category-pill" type="button" data-category="otros" role="tab" aria-selected="false">
-          <i class="fa-solid fa-shirt" aria-hidden="true"></i> Tenis Casuales &amp; Otros
+          <i class="fa-solid fa-person-walking" aria-hidden="true"></i> Tenis Casuales &amp; Otros
         </button>
       </div>
 
+      <!--SECCIÓN PARA EL CARRITO DE COMPRAS-->
 
-<!--SECCIÓN PARA EL CARRITO DE COMPRAS-->
+<div class="sneakerclub-grid" id="sneakerclub-grid"></div> </section>
 
-
-<!--SECCIÓN PARA LAS PROMOCIONES, OFERTAS O NOTICIAS-->
+      <!--SECCIÓN PARA LAS PROMOCIONES, OFERTAS O NOTICIAS-->
 <section id="contacto" class="newsletter">
       <div class="container newsletter-inner">
         <div>
@@ -182,6 +198,35 @@
 
 
 </main>
+
+  <!--========================IMPORTANTE: CARRITO DE COMPRAS ====================-->
+
+<div class="cart-sneakerclub" id="cart-sneakerclub" hidden></div>
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-sneakerclub-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="cart-sneakerclub-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+    <div class="cart-sneakerclub-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
 
 <!---==========SECCIÓN FOOTER===========--->
 <footer class="footer-sneakerclub">
@@ -239,9 +284,7 @@
   
 </footer>
 
-<!--Enlace para el js de los iconos-->
-<script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
-
+<!--Enlace js-->
     <script src="js/script.js"></script>
 
   </body>

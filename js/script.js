@@ -187,3 +187,80 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+// Menú de Sneaker Club //
+
+const productossneakerclub = [
+    {
+      id: 1,
+      nombre: "Adidas Samba Crema Azul",
+      categoria: "hamburguesas",
+      image: "img/1.jpg",
+      etiqueta: "Adidas",
+      descripcion: "Samba en piel crema con franjas azul marino, agujetas estampadas y suela gum.",
+      precio: 2999
+    },
+    {
+      id: 2,
+      nombre: "Adidas Campus 00s Gris",
+      categoria: "adidas",
+      image: "img/2.jpg",
+      etiqueta: "Adidas",
+      descripcion: "Gamuza gris con tres franjas blancas y agujetas voluminosas, suela gum al estilo skate.",
+      precio: 2499
+    },
+    {
+      id: 3,
+      nombre: "New Balance 550 Verde Classic",
+      categoria: "new-balance",
+      image: "img/3.jpg",
+      etiqueta: "New Balance",
+      descripcion: "Piel blanca, logo N en verde y gamuza gris. Un básico del basketball retro.",
+      precio: 3299
+    },
+    {
+      id: 4,
+      nombre: "Adidas Samba Vegan",
+      categoria: "adidas",
+      image: "img/4.jpg",
+      etiqueta: "Adidas",
+      descripcion: "El icónico Samba en blanco con franjas negras, puntera gris y suela de goma gum.",
+      precio: 2799
+    },
+    {
+      id: 5,
+      nombre: "New Balance 530 Navy",
+      categoria: "new-balance",
+      image: "img/5.jpg",
+      etiqueta: "New Balance",
+      descripcion: "Running retro en blanco con detalles azul marino, malla transpirable y suela con amortiguación ABZORB.",
+      precio: 2699
+    },
+    {
+      id: 6,
+      nombre: "Adidas Astir Plata",
+      categoria: "adidas",
+      image: "img/6.jpg",
+      etiqueta: "Adidas",
+      descripcion: "Silueta chunky en gris y plata con malla y detalles metálicos, de aire runner noventero.",
+      precio: 2499
+    },
+    {
+      id: 7,
+      nombre: "On Cloudnova Blanco",
+      categoria: "on",
+      image: "img/7.jpg",
+      etiqueta: "On",
+      descripcion: "Total white con suela CloudTec, ajuste tipo calcetín y estética limpia para el día a día.",
+      precio: 3999
+    },
+    {
+      id: 8,
+      nombre: "Adidas Campus 00s Negro",
+      categoria: "adidas",
+      image: "img/8.jpg",
+      etiqueta: "Adidas",
+      descripcion: "Gamuza negra con las tres franjas blancas, agujetas gruesas y suela gum de inspiración skate.",
+      precio: 2499
+    }
+  ];
